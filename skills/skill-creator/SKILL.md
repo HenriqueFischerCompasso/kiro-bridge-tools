@@ -1,6 +1,6 @@
 ---
 name: skill-creator
-description: Create new Kiro skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit or optimize an existing skill, run evals to test a skill's trigger accuracy, benchmark skill performance, or optimize a skill's description for better triggering. Eval runtime uses Kiro CLI / Kiro IDE terminal by default (falls back to claude CLI if kiro not found). Auto-trigger on phrases like "create a skill", "create kiro skill", "write a skill", "write kiro skill", "improve this skill", "test my skill", "run skill evals", "optimize skill description", "benchmark skill", or any mention of SKILL.md authoring.
+description: Use this skill to create, edit, evaluate, and optimize Kiro SKILL.md files. Triggers when the user wants to author a new skill from scratch, improve an existing skill's description for better triggering accuracy, run trigger evals against a skill, iterate on a skill with the eval-improve loop, validate SKILL.md structure, or package a skill for distribution. Activate on "create a skill", "write a skill", "new SKILL.md", "improve this skill", "optimize skill description", "run skill evals", "test my skill", "benchmark skill", "validate skill", or "package skill".
 metadata:
   source: https://github.com/anthropics/skills/tree/main/skills/skill-creator
   adapted_for: Kiro CLI + Kiro IDE terminal (runtime-backends.md)

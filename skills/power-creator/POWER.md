@@ -1,7 +1,7 @@
 ---
 name: power-creator
 displayName: "Power Creator"
-description: Create new Kiro Powers, modify and improve existing Powers, and measure Power triggering accuracy. Use this Power whenever the user wants to author a Power from scratch, edit an existing Power, run trigger evals against a Power's description, benchmark a Power's behavior with variance analysis, optimize a Power's description for better triggering accuracy, or package a Power for distribution. Auto-trigger on phrases like "create a power", "build a kiro power", "improve this power", "test my power", "evaluate power triggering", "optimize power description", or any mention of POWER.md authoring.
+description: Use this Power to create, edit, evaluate, and optimize Kiro POWER.md files. Triggers when the user wants to author a new Power from scratch, improve an existing Power's description for better triggering, run trigger evals against a Power, iterate with the eval-improve loop, validate POWER.md structure, or package a Power for distribution. Activate on "create a power", "new POWER.md", "build a kiro power", "improve this power", "optimize power description", "evaluate power triggering", "test my power", "benchmark power", "validate power", or "package power".
 keywords:
   - power
   - kiro-power
@@ -10,6 +10,7 @@ keywords:
   - triggering
   - description-optimization
   - benchmark
+  - POWER.md
 author: Salomão Santos
 metadata:
   source: https://github.com/anthropics/skills/tree/main/skills/skill-creator

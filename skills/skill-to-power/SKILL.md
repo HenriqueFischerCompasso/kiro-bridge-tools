@@ -2,7 +2,7 @@
 name: skill-to-power
 displayName: "Skill to Power"     
 author: "Salomão Santos"
-description: Convert a Kiro Skill directory into an equivalent Kiro Power directory. Use when user says "convert skill to power", "migrate skill to kiro", "skill to power", "create kiro power from skill", or provides a SKILL.md path and asks for Power output.
+description: Use this skill to convert a Kiro Skill directory (SKILL.md) into an equivalent Kiro Power directory (POWER.md + steering + hooks). Triggers when the user wants to migrate a skill to the Power format, transform SKILL.md into POWER.md, or generate a Power scaffold from an existing skill. Activate on "convert skill to power", "migrate skill to power", "skill to power", "transform SKILL.md to POWER.md", "create power from skill", or when the user provides a SKILL.md path and asks for Power output.
 ---
 
 # skill-to-power
